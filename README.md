@@ -1,4 +1,4 @@
-# CYA-1 – CS/IT Role (Systems Migration)
+# CYA-1 – CS/IT (Systems Migration) Internship Application & Interview Scheduling 
 
 ## Overview
 This repository documents my second Career Development Experience (CYA 01), focused on applying for a Computer Science / IT position at a land surveillance company in Ireland.
